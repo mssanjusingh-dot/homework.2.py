@@ -1,13 +1,13 @@
-num = float(input("Enter a decimal: "))
+num=int(input("enter a decimal : "))
 
-if num == 0:
-    print("0")
-else:
-    binary = ""
-    while num > 0:
+binary = ""
+    
+binary = ""
+while num > 0:
         remainder = num % 2
-        binary = str(remainder) + binary  
+        binary = str(remainder)+binary
         num = num // 2                    
 
-    print(binary)
+print(binary)
+
 
